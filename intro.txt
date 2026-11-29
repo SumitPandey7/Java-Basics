@@ -1,1 +1,18 @@
 This is java basics file. This is also a test branch file
+
+- Create a repo in git 
+- Clone in local 
+
+_ make changes 
+- Click on plus icon to add those changes
+- Write a commit message and commit 
+
+
+- Go to github 
+- Create a PR 
+- Merge into main 
+
+
+
+- Go to local 
+- Sync your local main with remote main
